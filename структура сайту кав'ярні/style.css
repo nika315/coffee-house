@@ -1,0 +1,281 @@
+/*СПІЛЬНІ СТИЛІ*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF8E8;
+    color: #5A3E2B;
+}
+
+header {
+    background-color: #D8B89A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h1 {
+    color: #5A3E2B;
+    font-size: 28px;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5A3E2B;
+    font-size: 18px;
+    margin-left: 25px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #8B5E3C;
+}
+
+nav a.active {
+    color: #8B5E3C;
+    border-bottom: 2px solid #8B5E3C;
+}
+
+/*ГОЛОВНА СТОРІНКА*/
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #5A3E2B;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #555;
+}
+
+.hero button {
+    margin-top: 25px;
+    background-color: #8B5E3C;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background-color: #6F472A;
+}
+
+.menu {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.menu h2 {
+    color: #5A3E2B;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 15px;
+    color: #5A3E2B;
+}
+
+/*СТОРІНКА МЕНЮ*/
+
+.page-title {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+.page-title h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    color: #666;
+    font-size: 18px;
+}
+
+.menu-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 20px 60px;
+}
+
+.menu-category {
+    margin-bottom: 50px;
+}
+
+.menu-category h3 {
+    font-size: 26px;
+    color: #8B5E3C;
+    border-bottom: 2px solid #D8B89A;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.menu-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-4px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-item-content {
+    padding: 18px;
+}
+
+.menu-item h4 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.menu-item p {
+    margin: 0 0 12px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.menu-item .price {
+    font-weight: bold;
+    color: #8B5E3C;
+    font-size: 18px;
+}
+
+/*СТОРІНКА ПРО НАС*/
+
+.about-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 70px;
+}
+
+.about-content {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    line-height: 1.7;
+}
+
+.about-content h3 {
+    color: #8B5E3C;
+    margin-top: 30px;
+}
+
+.about-content p {
+    font-size: 17px;
+    color: #444;
+}
+
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background: #FFF8E8;
+    border: 1px solid #D8B89A;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.value-card h4 {
+    margin: 0 0 10px;
+    color: #5A3E2B;
+}
+
+.value-card p {
+    margin: 0;
+    font-size: 15px;
+    color: #555;
+}
+
+/*ФУТЕР*/
+
+footer {
+    background-color: #D8B89A;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: #5A3E2B;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 17px;
+    margin: 8px 0;
+}
